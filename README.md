@@ -1,54 +1,50 @@
-<img src="./assets/studio.png" alt="Ayush Patel — Full-stack developer" width="100%">
+<picture><source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/desk/intro-m.svg"><img width="100%" src="./assets/desk/intro.svg" alt="Ayush Patel, full-stack developer in Gandhinagar, Gujarat, India. React, Node.js and Django."></picture>
 
-<p align="center"><a href="mailto:patelayush9929@gmail.com"><img src="./assets/mail.svg" alt="Email Ayush" width="128"></a> &nbsp; <a href="https://github.com/ayushpatel2012?tab=repositories"><img src="./assets/repos.svg" alt="Repositories" width="132"></a></p>
+<p align="center"><a href="mailto:patelayush9929@gmail.com"><img alt="Email me" src="./assets/desk/email.svg" width="110"></a> &nbsp; <a href="#technical-skills"><img alt="Skills" src="./assets/desk/skills.svg" width="87"></a> &nbsp; <a href="#live-demos"><img alt="Demos" src="./assets/desk/work.svg" width="96"></a> &nbsp; <a href="https://github.com/ayushpatel2012?tab=repositories"><img alt="Repositories" src="./assets/desk/repos.svg" width="136"></a></p>
 
-## Hi, I’m Ayush.
+I build web applications for **scheduling, healthcare and property rentals**. I work across the stack, from the React screen where someone picks a time to the database rule that keeps two people from booking it.
 
-I’m a full-stack developer in **Gandhinagar, India**. I build tools that connect what customers see with what staff need behind the desk. My favorite part is working through questions like *what happens when a walk-in and an online booking compete for the same time slot?*
+## Technical skills
 
-<picture><source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/tools-small.svg"><img src="./assets/tools.svg" alt="Frontend — React, JavaScript, HTML, CSS, Vite. Backend — Node.js, Express, Python, Django, PHP. Data — PostgreSQL, MySQL, MongoDB, TiDB." width="100%"></picture>
+<picture><source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/desk/stack-m.svg"><img width="100%" src="./assets/desk/stack.svg" alt="Frontend — React, JavaScript, Tailwind CSS, Vite. Backend — Node.js, Python, Django, PHP. Databases — PostgreSQL, MongoDB, MySQL, Redis. Delivery — Git, Docker, GitHub Actions, Vercel."></picture>
 
-## Selected work
+## GitHub overview
 
-<a href="https://github.com/ayushpatel2012/rentflix#readme"><picture><source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/case0-small.svg"><img src="./assets/case0.svg" alt="Rentflix — property rentals with React, Express and TiDB" width="100%"></picture></a>
+I joined GitHub in June 2024. My [public repositories](https://github.com/ayushpatel2012?tab=repositories) span JavaScript, Python and PHP.
 
-<a href="https://rentflix-rho.vercel.app/"><img src="./assets/live.svg" alt="Live demo" width="116"></a> &nbsp; <a href="https://github.com/ayushpatel2012/rentflix#readme"><img src="./assets/code.svg" alt="Project details" width="140"></a>
+<picture><source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/desk/languages-m.svg"><img width="100%" src="./assets/desk/languages.svg" alt="Language breakdown by bytes for four public repositories. JavaScript leads in Rentflix and Accurate Hair Cut, Python in ClinicOn CareSync and PHP in Online Home Services."></picture>
 
-<details>
-<summary><strong>How does Rentflix handle different roles?</strong></summary>
+<sub>GitHub language data from four public apps, December 2026. Each bar shows the share of code bytes in one repository.</sub>
 
-Renters can shortlist properties, owners can change availability, and administrators review listings. I separated the three dashboards and added permission checks to the API so each role can act only on the records it manages.
+## How I build
 
-</details>
+**Interfaces.** I design separate views for people doing different jobs. At a clinic, receptionists need the queue while doctors need the next patient’s record.
 
-<a href="https://github.com/ayushpatel2012/ClinicOn-CareSync#readme"><picture><source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/case1-small.svg"><img src="./assets/case1.svg" alt="ClinicOn CareSync — hospital management with Django and PostgreSQL" width="100%"></picture></a>
+**APIs and data.** I check permissions on the server and use database constraints for rules that must hold even when requests arrive together.
 
-<a href="https://clinicon-caresync.onrender.com/"><img src="./assets/live.svg" alt="Live demo" width="116"></a> &nbsp; <a href="https://github.com/ayushpatel2012/ClinicOn-CareSync#readme"><img src="./assets/code.svg" alt="Project details" width="140"></a>
+**Testing.** I write tests for cases that are easy to miss in a browser, including [session isolation across roles](https://github.com/ayushpatel2012/accurate-hair-cut/blob/main/backend/test/multi_role_session_isolation.test.js) and [invalid calendar dates](https://github.com/ayushpatel2012/rentflix/blob/main/browser-backend/tests/workflows.test.js).
 
-<details>
-<summary><strong>What happens after a patient books?</strong></summary>
+### What if two people book the same time?
 
-Reception staff check the patient in and issue a queue token. Doctors see the visit on their schedule and can record a consultation. I built separate views for patients, staff, doctors and administrators so each person sees the part of the visit they need.
+A customer books a barber from 10:00 to 10:30. At 10:15, a walk-in asks for 15 minutes. The two appointments start at different times, but they still overlap.
 
-</details>
+<picture><source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/desk/schedule-m.svg"><img width="100%" src="./assets/desk/schedule.svg" alt="Example timeline. Six five-minute blocks are booked from 10:00 to 10:30. A 10:15 walk-in conflicts with three blocks and can start at 10:30 instead."></picture>
 
-<a href="https://github.com/ayushpatel2012/accurate-hair-cut#readme"><picture><source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/case2-small.svg"><img src="./assets/case2.svg" alt="Accurate Hair Cut — salon scheduling with React, Node.js and MongoDB" width="100%"></picture></a>
+I split each appointment into five-minute blocks. MongoDB allows only one lock for each combination of barber, date and block. If two requests compete, the API returns `409 Conflict` so the customer can choose another time.
 
-<a href="https://accurate-hair-cut.vercel.app/"><img src="./assets/live.svg" alt="Live demo" width="116"></a> &nbsp; <a href="https://github.com/ayushpatel2012/accurate-hair-cut#readme"><img src="./assets/code.svg" alt="Project details" width="140"></a>
+[See the database rule](https://github.com/ayushpatel2012/accurate-hair-cut/blob/main/backend/src/models/SlotLock.js#L39-L45) · [Explore the booking logic](https://github.com/ayushpatel2012/accurate-hair-cut/blob/main/backend/src/controllers/bookingController.js)
 
-<details>
-<summary><strong>How do walk-ins and online bookings share a calendar?</strong></summary>
+## Live demos
 
-The booking service checks current appointments, temporary holds, locked slots and barber leave before offering a time. A walk-in enters the same schedule, so the front desk can see which chairs are free.
+Select a preview for the project details or a name below to try the app.
 
-</details>
+<a href="https://github.com/ayushpatel2012/rentflix#readme"><img src="./assets/desk/app0.svg" width="32%" alt="Rentflix project details"></a> <a href="https://github.com/ayushpatel2012/ClinicOn-CareSync#readme"><img src="./assets/desk/app1.svg" width="32%" alt="ClinicOn CareSync project details"></a> <a href="https://github.com/ayushpatel2012/accurate-hair-cut#readme"><img src="./assets/desk/app2.svg" width="32%" alt="Accurate Hair Cut project details"></a>
 
+**[Rentflix](https://rentflix-rho.vercel.app/)** · Search properties and compare rentals. [Project details](https://github.com/ayushpatel2012/rentflix#readme)
 
-### More work
+**[ClinicOn CareSync](https://clinicon-caresync.onrender.com/)** · Find a doctor and book a visit. [Project details](https://github.com/ayushpatel2012/ClinicOn-CareSync#readme)
 
-[**Online Home Services**](https://github.com/ayushpatel2012/online-home-services#readme) · I built a PHP and MySQL platform where customers book services, providers manage orders, and administrators approve providers and issue reports.
+**[Accurate Hair Cut](https://accurate-hair-cut.vercel.app/)** · Explore salon services and booking times. [Project details](https://github.com/ayushpatel2012/accurate-hair-cut#readme)
 
----
-
-**Get in touch** &nbsp; [patelayush9929@gmail.com](mailto:patelayush9929@gmail.com)
+[Browse all repositories](https://github.com/ayushpatel2012?tab=repositories) · [Email me](mailto:patelayush9929@gmail.com)
 
