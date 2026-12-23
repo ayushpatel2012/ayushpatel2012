@@ -1,34 +1,29 @@
-# Ayush Patel · GitHub profile design
+# Ayush Patel · GitHub Overview
 
-[Published Overview](https://github.com/ayushpatel2012) · [Profile source](./README.md) · [Artwork](./assets/engineering)
+[Live profile](https://github.com/ayushpatel2012) · [README](./README.md) · [Illustrations](./assets/studio)
 
-## What the first screen should answer
-
-A hiring manager should see my role, the applications I build and a way to reach me. An engineer should be able to follow a specific design decision into the code. The booking example connects those two audiences. Anyone can understand the problem of two people choosing the same time.
+![Pixel art of Ayush’s developer workspace](./assets/studio/desk.svg)
 
 ## Reading order
 
-1. **Identity.** The header pairs my name and role with a branching Git graph. The graph is decorative. GitHub’s own contribution section shows real activity.
-2. **Introduction.** Two sentences connect the calendar a customer sees with the database rules behind it. Keep email, demos and repositories within one line on typical phones.
-3. **Stack.** Eight labelled tools cover the interface, server, data and deployment. The [Devicon license](./assets/engineering/DEVICON-LICENSE.txt) accompanies the embedded icons.
-4. **Engineering example.** Two rescheduling requests compete for the same barber at 10:00. Follow the [unique index](https://github.com/ayushpatel2012/accurate-hair-cut/blob/main/backend/src/models/SlotLock.js#L42) and [response handling](https://github.com/ayushpatel2012/accurate-hair-cut/blob/main/backend/src/controllers/bookingController.js#L1127-L1197). The example assumes valid requests and illustrates one possible order.
-5. **Projects.** Screenshots open project guides. Names open deployed apps. Each description ends with a test a developer can inspect. A disclosure holds the additional PHP and MySQL project so GitHub’s pinned repositories remain close to the README.
+The first screen introduces my work and gives visitors a short route to a demo, my code or my email. Each project has a plain-text name and a separate **Live demo** link. The name and screenshot both open the project guide. Keep the description to one short workflow.
 
-## Visual system
+The toolkit groups skills by interface, server, data and delivery. Three expandable engineering notes explain how each app handles a specific failure. Each answer links to public code or tests so readers can check the behavior. The final link leads to a fourth project built with PHP and MySQL.
 
-| Element | Choice | Purpose |
-| --- | --- | --- |
-| Canvas | `#0B1120` with a navy gradient in the header | Keep artwork consistent across GitHub themes |
-| Primary and secondary type | `#F4F8FF` and `#AFC0DD` | Separate names and results from supporting labels |
-| Mint and coral | `#56E6BF` and `#FF9C7D` | Pair each outcome with its HTTP status in text |
-| Blue and violet | `#77ADFF` and `#B9A2FF` | Distinguish branches and highlight the index fields |
-| Typography | GitHub Markdown for prose, Arial or Helvetica in graphics, Consolas or Menlo for code | Keep links selectable and technical labels distinct |
+## Artwork and layout
 
-### Responsive layout and motion
+The illustrated desk uses a sunset palette and pixel geometry. A monitor, keyboard, plant, cat and coffee cup give the scene a human scale. The illustration is fictional.
 
-The README uses picture elements with a 680 px breakpoint. Each graphic has a desktop SVG and a dedicated `-sm.svg` variant. The stack changes from eight columns to two. The request diagram switches from horizontal to vertical flow. Project previews use 32% width each, with readable text links below them.
+| Element | Specification |
+| --- | --- |
+| Background and lettering | Deep plum `#291F40`, cream `#FFF2CA`, orange `#FFAB67` |
+| Preview backgrounds | Mint `#B3EBDA` for ClinicOn, lilac `#DAC7FA` for Rentflix, peach `#FFC89C` for Accurate Hair Cut |
+| Type | Arial or Helvetica for the name, Consolas or a monospace fallback for the role and location. GitHub renders the body text and links. |
+| Wide header | `desk.svg` places the name beside the scene at 1440 × 384 |
+| Narrow header | At 680 px and below, `desk-sm.svg` stacks the name above the scene at 720 × 650 |
+| Previews | Three 540 × 338 browser frames, each displayed at 32% width. Keep essential text in Markdown below the images. |
 
-The identity animation follows branches over nine seconds. The six-second booking animation traces two requests and briefly highlights their results. Both use CSS inside SVGs and run only when the browser reports no preference for reduced motion. All essential information remains visible in a still frame and in image descriptions.
+The cursor pulses, stars twinkle, steam rises and the cat blinks. SVG animations run only when the browser reports no preference for reduced motion. The booking note reuses [the request diagram](./assets/engineering/race.svg) and its [mobile version](./assets/engineering/race-sm.svg). Every outcome includes an HTTP status and a written explanation.
 
 ## Keeping the projects current
 
@@ -38,7 +33,7 @@ The identity animation follows branches over nine seconds. The six-second bookin
 | [Rentflix](https://rentflix-rho.vercel.app/) | Public rental search | [Owner access checks](https://github.com/ayushpatel2012/rentflix/blob/main/browser-backend/tests/workflows.test.js#L80-L89) |
 | [Accurate Hair Cut](https://accurate-hair-cut.vercel.app/) | Public salon landing page | [Walk-in scheduling tests](https://github.com/ayushpatel2012/accurate-hair-cut/blob/main/backend/test/barber_walkin_advance_booking.test.js) |
 
-Use a signed-out browser for screenshots. Exclude account menus, private records and staff dashboards. Keep the three preview files at a 520 × 328 aspect ratio. When a source file changes, confirm its linked lines still demonstrate the claim. Review the published Overview at 1330 × 920 and 390 × 844, then test every demo and repository link.
+Use a signed-out browser for screenshots. Exclude account menus, private records and staff dashboards. Keep the three preview files at a 540 × 338 aspect ratio. When a source file changes, confirm its linked lines still demonstrate the claim. Review the published Overview at 1330 × 920 and 390 × 844, then test every demo and repository link.
 
 ## Design references
 

@@ -1,8 +1,8 @@
 <picture><source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/studio/desk-sm.svg"><img width="100%" src="./assets/studio/desk.svg" alt="Ayush Patel, full-stack developer in Gandhinagar, India. Pixel art of a coding desk at sunset."></picture>
 
-I build web apps for people who manage busy schedules. My work spans patient queues, rental listings and appointments that have to fit around walk-ins.
+I build booking systems and rental marketplaces with React, Node.js and Django. I like working on the details that keep schedules accurate and customer data in the right hands.
 
-**[Email me](mailto:patelayush9929@gmail.com)** &nbsp; / &nbsp; [Browse my code](https://github.com/ayushpatel2012?tab=repositories) &nbsp; / &nbsp; [Engineering notes](#engineering-notes)
+**[Email me](mailto:patelayush9929@gmail.com)** &nbsp; / &nbsp; [Code](https://github.com/ayushpatel2012?tab=repositories) &nbsp; / &nbsp; [Engineering notes](#engineering-notes)
 
 ## Selected work
 
@@ -29,7 +29,7 @@ Barbers can check whether a haircut and beard trim will fit before the next appo
 <details>
 <summary><strong>How do I prevent two bookings for the same time?</strong></summary>
 
-Two customers try to move their appointments to 10:00 with the same barber. Both saw the slot as available. How do I make sure only one booking goes through?
+Two customers try to move their appointments to 10:00 with the same barber. Both saw an open slot.
 
 <picture><source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/engineering/race-sm.svg"><img width="100%" src="./assets/engineering/race.svg" alt="Example from Accurate Hair Cut. Request A claims the slot and receives 200 OK. The MongoDB unique index prevents request B from claiming it again, so the API returns 409 Conflict."></picture>
 
