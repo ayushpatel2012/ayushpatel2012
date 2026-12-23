@@ -1,50 +1,79 @@
-<picture><source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/orbit/intro-m.svg"><img width="100%" src="./assets/orbit/intro.svg" alt="Ayush Patel, full-stack developer in Gandhinagar, Gujarat, India. React, Node.js and Django."></picture>
+<picture><source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/river/cover-mobile.svg"><img width="100%" src="./assets/river/cover.svg" alt="Ayush Patel, full-stack developer based in Gandhinagar, Gujarat, India."></picture>
 
-<p align="center"><a href="mailto:patelayush9929@gmail.com"><img alt="Email me" src="./assets/orbit/email.svg" width="110"></a> &nbsp; <a href="#technical-skills"><img alt="Skills" src="./assets/orbit/skills.svg" width="87"></a> &nbsp; <a href="#live-demos"><img alt="Demos" src="./assets/orbit/work.svg" width="96"></a> &nbsp; <a href="https://github.com/ayushpatel2012?tab=repositories"><img alt="Repositories" src="./assets/orbit/repos.svg" width="136"></a></p>
+I use **React, Node.js and Django** to build scheduling tools and marketplaces. I’m especially interested in what happens between a click and a confirmation, like keeping a time slot available to exactly one customer when two people book at once.
 
-I build web applications for **scheduling, healthcare and property rentals**. I work across the stack, from the React screen where someone picks a time to the database rule that keeps two people from booking it.
+[Email me](mailto:patelayush9929@gmail.com) &nbsp; / &nbsp; [Explore my work](#selected-work) &nbsp; / &nbsp; [Browse repositories](https://github.com/ayushpatel2012?tab=repositories)
 
-## Technical skills
+## Tools I use
 
-<picture><source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/orbit/stack-m.svg"><img width="100%" src="./assets/orbit/stack.svg" alt="Frontend — React, JavaScript, Tailwind CSS, Vite. Backend — Node.js, Python, Django, PHP. Databases — PostgreSQL, MongoDB, MySQL, Redis. Delivery — Git, Docker, GitHub Actions, Vercel."></picture>
+<picture><source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/river/toolkit-mobile.svg"><img width="100%" src="./assets/river/toolkit.svg" alt="Interface — React, JavaScript, Tailwind CSS and Vite. Server — Node.js, Python, Django and PHP. Data — PostgreSQL, MySQL, MongoDB and Redis. Delivery — Git, Docker, GitHub Actions and Vercel."></picture>
 
-## GitHub overview
+<details>
+<summary><strong>Which languages do I use most?</strong></summary>
 
-I joined GitHub in June 2024. My [public repositories](https://github.com/ayushpatel2012?tab=repositories) span JavaScript, Python and PHP.
+Python powers my clinic app, JavaScript runs on both sides of Rentflix and Accurate Hair Cut, and I used PHP for Online Home Services.
 
-<picture><source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/orbit/languages-m.svg"><img width="100%" src="./assets/orbit/languages.svg" alt="Language breakdown by bytes for four public repositories. JavaScript leads in Rentflix and Accurate Hair Cut, Python in ClinicOn CareSync and PHP in Online Home Services."></picture>
+<picture><source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/river/mix-mobile.svg"><img width="100%" src="./assets/river/mix.svg" alt="Leading languages by repository. Rentflix uses 86.5% JavaScript, ClinicOn CareSync 56.8% Python, Accurate Hair Cut 98.3% JavaScript and Online Home Services 46.8% PHP."></picture>
 
-<sub>GitHub language data from four public apps, December 2026. Each bar shows the share of code bytes in one repository.</sub>
+<sub>Each bar shows the leading language’s share of code bytes in a public repository, measured by GitHub in December 2026.</sub>
 
-## How I build
+</details>
 
-**Interfaces** · Patients can search for a doctor and check fees before signing in. Receptionists see the queue, and doctors see the next patient’s record.
+## Selected work
 
-**APIs and data** · I check permissions on the server and use database constraints for rules that must hold even when requests arrive together.
+<a href="https://github.com/ayushpatel2012/ClinicOn-CareSync#readme"><picture><source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/river/clinic-mobile.svg"><img width="100%" src="./assets/river/clinic.svg" alt="ClinicOn CareSync, a Django and PostgreSQL app. Open project details. The preview shows the public doctor search page."></picture></a>
 
-**Testing** · I write tests for cases that are easy to miss in a browser, including [session isolation across roles](https://github.com/ayushpatel2012/accurate-hair-cut/blob/main/backend/test/multi_role_session_isolation.test.js) and [invalid calendar dates](https://github.com/ayushpatel2012/rentflix/blob/main/browser-backend/tests/workflows.test.js).
+Patients can compare consultation fees and available times before they sign in. I built separate views for receptionists and doctors so each can follow the same visit from check-in to consultation.
 
-### What if two people book the same time?
+**[Find a doctor](https://clinicon-caresync.onrender.com/)** &nbsp; / &nbsp; [Project details](https://github.com/ayushpatel2012/ClinicOn-CareSync#readme)
 
-A customer books a barber from 10:00 to 10:30. At 10:15, a walk-in asks for 15 minutes. The two appointments start at different times, but they still overlap.
+<details>
+<summary>How I keep the calendar and booking form in sync</summary>
 
-<picture><source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/orbit/schedule-m.svg"><img width="100%" src="./assets/orbit/schedule.svg" alt="Example timeline. Six five-minute blocks are booked from 10:00 to 10:30. A 10:15 walk-in conflicts with three blocks and can start at 10:30 instead."></picture>
+The booking form checks the requested time against the doctor’s schedule. I wrote tests that compare the calendar with accepted bookings, reject unlisted times and prevent a stale request from overwriting a completed visit.
 
-I split each appointment into five-minute blocks. MongoDB allows only one lock for each combination of barber, date and block. If two requests compete, the API returns `409 Conflict` so the customer can choose another time.
+[Read the clinic workflow tests](https://github.com/ayushpatel2012/ClinicOn-CareSync/blob/main/apps/api/tests/test_clinic_workflows.py)
 
-[See the database rule](https://github.com/ayushpatel2012/accurate-hair-cut/blob/main/backend/src/models/SlotLock.js#L39-L45) · [Explore the booking logic](https://github.com/ayushpatel2012/accurate-hair-cut/blob/main/backend/src/controllers/bookingController.js)
+</details>
 
-## Live demos
+<br>
 
-Select a screenshot to explore the code or a project name to open the live app.
+<a href="https://github.com/ayushpatel2012/rentflix#readme"><picture><source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/river/rental-mobile.svg"><img width="100%" src="./assets/river/rental.svg" alt="Rentflix, a rental marketplace built with React, Express and TiDB. Open project details."></picture></a>
 
-<a href="https://github.com/ayushpatel2012/rentflix#readme"><img src="./assets/orbit/app0.svg" width="32%" alt="Rentflix project details"></a> <a href="https://github.com/ayushpatel2012/ClinicOn-CareSync#readme"><img src="./assets/orbit/app1.svg" width="32%" alt="ClinicOn CareSync public doctor search homepage and project details"></a> <a href="https://github.com/ayushpatel2012/accurate-hair-cut#readme"><img src="./assets/orbit/app2.svg" width="32%" alt="Accurate Hair Cut project details"></a>
+Renters can filter homes and shops by location and budget, save a shortlist and request a visit. Owners manage prices and availability from their own dashboard.
 
-**[Rentflix](https://rentflix-rho.vercel.app/)** · Search properties and compare rentals. [Project details](https://github.com/ayushpatel2012/rentflix#readme)
+**[Browse rentals](https://rentflix-rho.vercel.app/)** &nbsp; / &nbsp; [Project details](https://github.com/ayushpatel2012/rentflix#readme)
 
-**[ClinicOn CareSync](https://clinicon-caresync.onrender.com/)** · Find a doctor and book a visit. [Project details](https://github.com/ayushpatel2012/ClinicOn-CareSync#readme)
+<details>
+<summary>How I separate renter, owner and admin access</summary>
 
-**[Accurate Hair Cut](https://accurate-hair-cut.vercel.app/)** · Explore salon services and booking times. [Project details](https://github.com/ayushpatel2012/accurate-hair-cut#readme)
+The API checks who is making each request. My tests cover cases where a renter tries to use an owner action, a user switches roles or an administrator restores an archived account.
 
-[Browse all repositories](https://github.com/ayushpatel2012?tab=repositories) · [Email me](mailto:patelayush9929@gmail.com)
+[Read the marketplace tests](https://github.com/ayushpatel2012/rentflix/blob/main/browser-backend/tests/workflows.test.js)
 
+</details>
+
+<br>
+
+<a href="https://github.com/ayushpatel2012/accurate-hair-cut#readme"><picture><source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/river/salon-mobile.svg"><img width="100%" src="./assets/river/salon.svg" alt="Accurate Hair Cut, a booking system built with React, Node.js and MongoDB. Open project details."></picture></a>
+
+Online appointments and walk-ins share one schedule. I built a booking flow that checks a barber’s availability for the full service, including any extras the customer adds at the desk.
+
+**[View salon services](https://accurate-hair-cut.vercel.app/)** &nbsp; / &nbsp; [Project details](https://github.com/ayushpatel2012/accurate-hair-cut#readme)
+
+<details>
+<summary>How I prevent overlapping bookings</summary>
+
+If the next appointment starts at 10:30, a 15-minute haircut fits at 10:15. Adding a ten-minute beard trim would run into the next customer’s time.
+
+I split each service into five-minute blocks. A unique MongoDB index lets only one reservation hold each block for a given barber and date. If two customers compete for a block, the API returns a conflict so the second customer can choose another time.
+
+[See the database constraint](https://github.com/ayushpatel2012/accurate-hair-cut/blob/main/backend/src/models/SlotLock.js) &nbsp; / &nbsp; [Read the walk-in tests](https://github.com/ayushpatel2012/accurate-hair-cut/blob/main/backend/test/barber_walkin_advance_booking.test.js)
+
+</details>
+
+**[Online Home Services](https://github.com/ayushpatel2012/online-home-services#readme)** is my PHP and MySQL project for booking home visits. Providers can manage orders, and customers can download invoices once the work is complete.
+
+## Get in touch
+
+For full-stack roles, collaborations or questions about my code, email me at **[patelayush9929@gmail.com](mailto:patelayush9929@gmail.com)**.
