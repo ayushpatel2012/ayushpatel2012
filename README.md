@@ -1,15 +1,15 @@
 <picture><source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/river/cover-mobile.svg"><img width="100%" src="./assets/river/cover.svg" alt="Ayush Patel, full-stack developer based in Gandhinagar, Gujarat, India."></picture>
 
-I use **React, Node.js and Django** to build scheduling tools and marketplaces. I’m especially interested in what happens between a click and a confirmation, like keeping a time slot available to exactly one customer when two people book at once.
+I build booking systems and marketplaces with **React, Node.js and Django**. My work connects what people see on screen with the rules behind it, from showing a doctor’s available hours to preventing double bookings.
 
-[Email me](mailto:patelayush9929@gmail.com) &nbsp; / &nbsp; [Explore my work](#selected-work) &nbsp; / &nbsp; [Browse repositories](https://github.com/ayushpatel2012?tab=repositories)
+[Email me](mailto:patelayush9929@gmail.com) &nbsp; / &nbsp; [Projects](#selected-work) &nbsp; / &nbsp; [Repositories](https://github.com/ayushpatel2012?tab=repositories)
 
 ## Tools I use
 
 <picture><source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/river/toolkit-mobile.svg"><img width="100%" src="./assets/river/toolkit.svg" alt="Interface — React, JavaScript, Tailwind CSS and Vite. Server — Node.js, Python, Django and PHP. Data — PostgreSQL, MySQL, MongoDB and Redis. Delivery — Git, Docker, GitHub Actions and Vercel."></picture>
 
 <details>
-<summary><strong>Which languages do I use most?</strong></summary>
+<summary><strong>Which language leads in each project?</strong></summary>
 
 Python powers my clinic app, JavaScript runs on both sides of Rentflix and Accurate Hair Cut, and I used PHP for Online Home Services.
 
@@ -23,14 +23,14 @@ Python powers my clinic app, JavaScript runs on both sides of Rentflix and Accur
 
 <a href="https://github.com/ayushpatel2012/ClinicOn-CareSync#readme"><picture><source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/ayushpatel2012/ayushpatel2012/main/assets/river/clinic-mobile.svg"><img width="100%" src="./assets/river/clinic.svg" alt="ClinicOn CareSync, a Django and PostgreSQL app. Open project details. The preview shows the public doctor search page."></picture></a>
 
-Patients can compare consultation fees and available times before they sign in. I built separate views for receptionists and doctors so each can follow the same visit from check-in to consultation.
+Patients can compare consultation fees and available times before they sign in. Receptionists manage check-ins and doctors review visits from separate dashboards.
 
 **[Find a doctor](https://clinicon-caresync.onrender.com/)** &nbsp; / &nbsp; [Project details](https://github.com/ayushpatel2012/ClinicOn-CareSync#readme)
 
 <details>
 <summary>How I keep the calendar and booking form in sync</summary>
 
-The booking form checks the requested time against the doctor’s schedule. I wrote tests that compare the calendar with accepted bookings, reject unlisted times and prevent a stale request from overwriting a completed visit.
+The booking form checks the requested time against the doctor’s schedule. My tests check that patients can book only listed times and that a stale request can’t overwrite a completed visit.
 
 [Read the clinic workflow tests](https://github.com/ayushpatel2012/ClinicOn-CareSync/blob/main/apps/api/tests/test_clinic_workflows.py)
 
